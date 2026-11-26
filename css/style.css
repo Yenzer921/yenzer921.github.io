@@ -314,6 +314,10 @@ strong { color: var(--text); font-weight: 600; }
   transition: color .2s;
 }
 .project__link:hover { color: var(--accent); }
+.project__links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 20px; }
+.project__links .project__link { margin-top: 0; }
+.project__link--live { color: var(--accent); }
+.project__link--live:hover { color: #ff7a64; }
 .card:hover { border-color: #353d50; transform: translateY(-3px); }
 
 /* Awards */
