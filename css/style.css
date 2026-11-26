@@ -297,9 +297,23 @@ strong { color: var(--text); font-weight: 600; }
 .soft { margin-top: 20px; }
 
 /* Projects */
+.project { display: flex; flex-direction: column; }
 .project p { color: var(--muted); margin-bottom: 20px; }
-.project__top { margin-bottom: 14px; }
-.project__year { font-family: var(--font-mono); font-size: 13px; color: var(--accent); }
+.project .tags { margin-bottom: 22px; }
+.project__top {
+  display: flex; justify-content: space-between; gap: 12px;
+  margin-bottom: 14px;
+  font-family: var(--font-mono); font-size: 13px;
+}
+.project__year { color: var(--accent); }
+.project__kind { color: var(--muted); }
+.project__link {
+  margin-top: auto;
+  font-size: 14px; font-weight: 600;
+  color: var(--text);
+  transition: color .2s;
+}
+.project__link:hover { color: var(--accent); }
 .card:hover { border-color: #353d50; transform: translateY(-3px); }
 
 /* Awards */
